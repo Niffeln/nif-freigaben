@@ -1,0 +1,3 @@
+NIF-FREIGABEN 1
+stand 1798375139
+ende 0
